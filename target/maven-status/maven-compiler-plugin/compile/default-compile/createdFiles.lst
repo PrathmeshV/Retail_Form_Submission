@@ -1,0 +1,6 @@
+com\retailstore\exception\WeakPasswordException.class
+com\retailstore\exception\DuplicateEmailException.class
+com\retailstore\exception\GlobalExceptionHandler.class
+com\retailstore\exception\SessionExpiredException.class
+com\retailstore\exception\InvalidCredentialsException.class
+com\retailstore\config\SecurityConfig.class
