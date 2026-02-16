@@ -38,4 +38,9 @@ public class AuthController {
         authService.logout(sessionId);
         return ResponseEntity.ok("Logged out");
     }
+
+    @GetMapping("/test")
+    public String test() {
+        return "Backend Connected Successfully!";
+    }
 }
